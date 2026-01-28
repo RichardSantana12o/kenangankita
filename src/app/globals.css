@@ -1,26 +1,38 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fff6ec; /* Warm Cream */
+  --foreground: #4a4a4a; /* Primary Text */
+
+  --love-pink: #f7c6d0;
+  --warm-cream: #fff6ec;
+  --rose-pink: #e5989b;
+  --dusty-lavender: #cdb4db;
+  --soft-brown: #6d6875;
+  --warm-gray: #9a8c98;
+  --text-primary: #4a4a4a;
+  --text-muted: #7a7a7a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-love-pink: var(--love-pink);
+  --color-warm-cream: var(--warm-cream);
+  --color-rose-pink: var(--rose-pink);
+  --color-dusty-lavender: var(--dusty-lavender);
+  --color-soft-brown: var(--soft-brown);
+  --color-warm-gray: var(--warm-gray);
+  --color-text-primary: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), sans-serif;
 }
